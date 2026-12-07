@@ -1,6 +1,6 @@
 # boolkit
 
-[![tests](https://github.com/afnanamirruddin/boolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/afnanamirruddin/boolkit/actions/workflows/tests.yml)
+[![tests](https://github.com/byafnan/boolkit/actions/workflows/tests.yml/badge.svg)](https://github.com/byafnan/boolkit/actions/workflows/tests.yml)
 
 A small command-line toolkit for Boolean algebra. It prints truth tables, checks whether two expressions are equal, writes the canonical sum-of-minterms and product-of-maxterms forms, and simplifies an expression to a minimal sum of products with the Quine-McCluskey method. Plain C++17, no dependencies.
 
